@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="288" viewBox="0 0 1000 288" role="img" aria-labelledby="title desc">
+<title id="title">Luan Oliveira — Engenharia de Software</title>
+<desc id="desc">Desenvolvimento Full Stack e Back-End, liderança técnica, Manaus, Brasil. Identidade visual em verde-esmeralda e ciano.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D1117"/><stop offset=".55" stop-color="#102426"/><stop offset="1" stop-color="#164747"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10B981"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#22D3EE" stop-opacity=".13"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#99F6E4" stroke-opacity=".055"/></pattern>
+  <clipPath id="clip"><rect x="1" y="1" width="998" height="286" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1000" height="288" fill="url(#bg)"/>
+  <rect width="1000" height="288" fill="url(#grid)"/>
+  <ellipse cx="850" cy="140" rx="290" ry="260" fill="url(#glow)"/>
+  <g fill="none" stroke="#22D3EE" stroke-opacity=".13" stroke-width="1.5">
+    <path d="M754 0v40l55 55h191M812 0v24l65 65h123M867 0v15l43 43h90M1000 165H919l-51 51v72M1000 208h-54l-49 49v31"/>
+    <circle cx="809" cy="95" r="4" fill="#22D3EE"/><circle cx="868" cy="216" r="4" fill="#22D3EE"/>
+  </g>
+  <rect x="42" y="47" width="158" height="158" rx="30" fill="#0D1A1D" stroke="#24625D"/>
+  <path d="M76 82h17v76h47v17H76z" fill="url(#accent)"/>
+  <rect x="111" y="82" width="57" height="69" rx="16" fill="none" stroke="#22D3EE" stroke-width="15"/>
+  <path d="M41 228H959" stroke="#76C9C0" stroke-opacity=".23"/>
+  <text x="235" y="65" fill="#34D399" font-family="Verdana,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="3">ENGENHARIA DE SOFTWARE</text>
+  <text x="231" y="121" fill="#E6EDF3" font-family="Verdana,Arial,sans-serif" font-size="53" font-weight="700">Luan Oliveira</text>
+  <text x="235" y="158" fill="#67E8F9" font-family="Verdana,Arial,sans-serif" font-size="23" font-weight="600">Desenvolvedor Full Stack &amp; Back-End</text>
+  <rect x="235" y="175" width="97" height="4" rx="2" fill="url(#accent)"/>
+  <text x="235" y="203" fill="#B7D4D1" font-family="Verdana,Arial,sans-serif" font-size="17">Tecnologia para resolver problemas reais.</text>
+  <circle cx="49" cy="257" r="5" fill="#34D399"/><text x="63" y="263" fill="#B7D4D1" font-family="Verdana,Arial,sans-serif" font-size="15">Manaus, Brasil</text>
+  <text x="958" y="263" text-anchor="end" fill="#B7D4D1" font-family="Verdana,Arial,sans-serif" font-size="15">Arquitetura de sistemas  /  Liderança técnica</text>
+</g>
+<rect x="1" y="1" width="998" height="286" rx="18" stroke="#2B5554" fill="none" stroke-width="2"/>
+</svg>
