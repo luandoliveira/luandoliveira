@@ -127,12 +127,12 @@ Atualmente, busco aprofundar meus conhecimentos em arquitetura de software, obse
 
 ## Atividade no GitHub
 
-<div align="center">
-  <img width="49%" alt="Estatísticas de atividade no GitHub" src="https://github-readme-stats.vercel.app/api?username=luandoliveira&show_icons=true&hide_border=true&bg_color=0D1117&title_color=34D399&text_color=E6EDF3&icon_color=22D3EE&locale=pt-br"/>
-  <img width="49%" alt="Linguagens em repositórios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luandoliveira&layout=compact&hide_border=true&bg_color=0D1117&title_color=34D399&text_color=E6EDF3&locale=pt-br"/>
-</div>
+Acompanhe minhas contribuições e explore os repositórios públicos diretamente no GitHub.
 
-> As estatísticas refletem a atividade que o serviço consegue consultar e não representam toda a minha experiência em projetos institucionais privados.
+- [Histórico de contribuições](https://github.com/luandoliveira#js-contribution-activity)
+- [Repositórios e linguagens utilizadas](https://github.com/luandoliveira?tab=repositories)
+
+> Parte da minha experiência profissional está em projetos institucionais privados e não aparece nas estatísticas públicas do perfil.
 
 ---
 
